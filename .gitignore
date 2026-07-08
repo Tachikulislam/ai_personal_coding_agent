@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- Environment variables / secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- FAISS / vectorstore data ----
+# If you save the FAISS index to disk (vectorstore.save_local(...)),
+# ignore the generated index files - they're regenerated from docs_text
+# and can get large; don't push them to GitHub.
+faiss_index/
+*.faiss
+*.pkl
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Ollama model cache (if run locally in-project, rare but just in case) ----
+.ollama/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- IDE / editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Local data / personal documents (if you load your own notes for RAG) ----
+# Uncomment if you don't want your personal notes pushed to a public repo
+# data/
+# my_notes/

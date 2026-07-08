@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langgraph
+ddgs
+duckduckgo-search
+faiss-cpu
